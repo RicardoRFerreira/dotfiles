@@ -1,4 +1,4 @@
-vim.keymap.set('n', '-', '<cmd>Ex<CR>', {desc = 'Open Netrw'})
+vim.keymap.set('n', '-', '<Plug>(nvim-dir-up)')
 
 -- Clear highlights on search when pressing <Esc> in normal mode
 --  See `:help hlsearch`
